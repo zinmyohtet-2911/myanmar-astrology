@@ -1,0 +1,89 @@
+:root {
+  --bg-main: #080F19;
+  --bg-card: #131B2E;
+  --primary: #D4AF37;
+  --primary-text: #F1F5F9;
+  --secondary-text: #94A3B8;
+}
+
+/* တစ်မျက်နှာလုံး နောက်ခံအရောင် အပြည့်ဖြစ်စေရန် */
+body {
+  background-color: var(--bg-main);
+  color: var(--primary-text);
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.home-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+  background-color: var(--bg-main);
+}
+
+.home-header {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: var(--primary); /* ခေါင်းစဉ်ကို ရွှေရောင်ဖြင့် ပေါ်လွင်စေရန် */
+}
+
+.home-text {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto 16px auto;
+  color: var(--secondary-text);
+}
+
+.home-subtext {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 32px;
+  color: var(--primary-text);
+}
+
+.zodiac-container {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  width: 180px;
+  margin: 12px;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(212, 175, 55, 0.2); /* ရွှေရောင် ဘောင်ခပ်ပါးပါးလေး */
+  background-color: var(--bg-card);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.zodiac-container:hover {
+  transform: translateY(-5px);
+  border-color: var(--primary); /* Mouse တင်လိုက်ရင် ဘောင်ရွှေရောင်တောက်လာစေရန် */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.zodiac-image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  background-color: var(--bg-main);
+}
+
+.zodiac-link {
+  display: inline-block;
+  width: 100%;
+  padding: 8px 0;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 6px;
+  color: var(--bg-main); /* ရွှေရောင်နောက်ခံပေါ်တွင် စာသားထင်ရှားစေရန် အနက်ရင့်ရောင်သုံးထားသည် */
+  background-color: var(--primary);
+  transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+.zodiac-link:hover {
+  opacity: 0.9; /* Hover လုပ်ရင် အရောင်အနည်းငယ် ပြောင်းသွားစေရန် */
+}
