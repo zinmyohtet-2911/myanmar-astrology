@@ -4,7 +4,7 @@ A web application showcasing the Myanmar Zodiac signs based on the day of the we
 
 ## Live Demo
 - **Live Site:** [Add your Vercel link here](https://your-project-name.vercel.app)
-- **Repository:** [Add your GitHub link here](https://github.com/your-username/your-repo-name)
+
 
 ## Features
 - **Zodiac Overview:** Displays all days of the week with their corresponding Myanmar Zodiac animal signs.
