@@ -3,7 +3,7 @@
 A web application showcasing the Myanmar Zodiac signs based on the day of the week (Sunday to Saturday). This project was built as a hands-on exercise to practice **Dynamic Routing / Dynamic Segments** in Next.js (App Router) while presenting traditional Burmese astrology readings in English.
 
 ## Live Demo
-- **Live Site:** [Add your Vercel link here](https://your-project-name.vercel.app)
+- **Live Site:** https://myanmar-astrology-3plls4h2q-zinmyohtet-2911s-projects.vercel.app/
 
 
 ## Features
