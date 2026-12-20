@@ -1,4 +1,5 @@
 import { sign } from '@/data/zodiac'
+import "./global.css"
 
 type ZodiacPageProps = {
     params: Promise<{slug:string}>;
